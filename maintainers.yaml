@@ -12,9 +12,9 @@ maintainers:
           - shaneutt
       - name: "core-maintainers"
         members:
-          - alexsnaps
           - leseb
           - twghu
+          - aslakknutsen
       - name: "ai-maintainers"
         members:
           - leseb
@@ -26,9 +26,14 @@ maintainers:
       - name: "policy-maintainers"
         members:
           - araujof
+      - name: "gateway-controller-maintainers"
+        members:
+          - guicassolato
+          - maleck13
       - name: "community-maintainers"
         members:
           - davidgs
+          - rikatz
       # Unmanaged teams: teams with "managed: false" are tracked here for
       # documentation but are excluded from CNCF resource provisioning
       # (mailing lists, service desk, Copilot seats, handle verification).
@@ -36,7 +41,6 @@ maintainers:
         managed: false
         members:
           - aslakknutsen
-          - alexsnaps
           - leseb
           - dgn
           - araujof
@@ -44,11 +48,18 @@ maintainers:
           - elevran
           - twghu
           - eoinfennessy
+          - adam-cattermole
+          - averevki
+          - DaliborD45
+          - eguzki
+          - guicassolato
+          - maleck13
+          - nerdalert
+          - terylt
       - name: "ai-reviewers"
         managed: false
         members:
           - aslakknutsen
-          - alexsnaps
           - nerdalert
           - Ladas
           - yossiovadia
@@ -68,11 +79,22 @@ maintainers:
           - crstrn13
           - henschwartz
           - szedan-rh
+          - Artemon-line
+          - cdoern
+          - derekhiggins
+          - EleanorWho
+          - eoinfennessy
+          - nathan-weinberg
+          - r-papso
+          - skamenan7
+          - tsisodia10
+          - VaishnaviHire
       - name: "grid-reviewers"
         managed: false
         members:
           - evacchi
           - jordigilh
+          - nerdalert
       - name: "policy-reviewers"
         managed: false
         members:
@@ -84,6 +106,24 @@ maintainers:
           - terylt
           - yehuditkerido
           - szedan-rh
+          - eguzki
+      - name: "gateway-controller-reviewers"
+        managed: false
+        members:
+          - averevki
+          - azgabur
+          - Boomatang
+          - jjkiely
+          - maksymvavilov
+          - mikenairn
+          - philbrookes
+          - silvi-t
+          - thomasmaas
+      - name: "enhancements-reviewers"
+        managed: false
+        members:
+          - jland-redhat
       - name: "emeritus"
         managed: false
-        members: []
+        members:
+          - alexsnaps
